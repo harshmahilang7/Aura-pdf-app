@@ -1,0 +1,6 @@
+{
+  "name": "Aura PDF",
+  "description": "A professional, offline-first PDF Viewer and Utility app with password remover, adder, merge, split, and image-to-PDF conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
